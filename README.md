@@ -22,10 +22,6 @@ Open to learning new things and exploring new opportunities
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 
-### Projects
-
-- **[Camber](https://github.com/SanX4/Camber)**: use an Android phone as a camera for Windows 11, with local encrypted transport and a virtual camera.
-- **[MW4 Texture Control](https://github.com/SanX4/mw4-texture-control)**: Windows app for MW4 texture streaming, offline texture downloads and session diagnostics.
 
 ### Connect with me
 
