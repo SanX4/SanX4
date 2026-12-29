@@ -49,6 +49,8 @@ Open to learning new things and exploring new opportunities.
     <td>
       <img alt="React" src="https://img.shields.io/badge/React-24292F?style=flat-square&logo=react&logoColor=61DAFB">
       <img alt="Next.js" src="https://img.shields.io/badge/Next.js-24292F?style=flat-square&logo=nextdotjs&logoColor=FFFFFF">
+      <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-24292F?style=flat-square&logo=tailwindcss&logoColor=57C4D8">
+      <img alt="Three.js" src="https://img.shields.io/badge/Three.js-24292F?style=flat-square&logo=threedotjs&logoColor=FFFFFF">
       <img alt="Svelte" src="https://img.shields.io/badge/Svelte-24292F?style=flat-square&logo=svelte&logoColor=FF7A6B">
       <img alt="Vite" src="https://img.shields.io/badge/Vite-24292F?style=flat-square&logo=vite&logoColor=B794FF">
       <img alt="Vercel" src="https://img.shields.io/badge/Vercel-24292F?style=flat-square&logo=vercel&logoColor=FFFFFF">
@@ -75,6 +77,7 @@ Open to learning new things and exploring new opportunities.
       <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-24292F?style=flat-square&logo=postgresql&logoColor=9CC4FF">
       <img alt="Supabase" src="https://img.shields.io/badge/Supabase-24292F?style=flat-square&logo=supabase&logoColor=3ECF8E">
       <img alt="SQLite" src="https://img.shields.io/badge/SQLite-24292F?style=flat-square&logo=sqlite&logoColor=6FA8FF">
+      <img alt="Prisma" src="https://img.shields.io/badge/Prisma-24292F?style=flat-square&logo=prisma&logoColor=FFFFFF">
       <img alt="MySQL" src="https://img.shields.io/badge/MySQL-24292F?style=flat-square&logo=mysql&logoColor=9CC4FF">
       <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-24292F?style=flat-square&logo=mongodb&logoColor=7FD19B">
     </td>
@@ -96,7 +99,7 @@ Open to learning new things and exploring new opportunities.
   <a href="mailto:sasan.blueboy@gmail.com"><img src="https://img.shields.io/badge/Email-B9501C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SanX4&amp;hide_border=true&amp;background=00000000&amp;disable_animations=true&amp;ring=E9935F&amp;fire=E9935F&amp;currStreakLabel=E9935F&amp;currStreakNum=F0F3F8&amp;sideNums=F0F3F8&amp;sideLabels=9AA5B5&amp;dates=9AA5B5&amp;stroke=9AA5B540">
     <img src="https://streak-stats.demolab.com?user=SanX4&amp;hide_border=true&amp;background=00000000&amp;disable_animations=true&amp;ring=B9501C&amp;fire=B9501C&amp;currStreakLabel=B9501C&amp;currStreakNum=1B2230&amp;sideNums=1B2230&amp;sideLabels=566174&amp;dates=566174&amp;stroke=56617440" alt="GitHub contribution streak">
